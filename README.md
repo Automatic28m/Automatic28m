@@ -15,7 +15,7 @@ Lately, AI brings a lot values to the society rapidly. As a young person who's s
 
 ### Language skill
 * 🇬🇧  2024 - TOEIC 690
-* 🇬🇧  2026 - RT-TEP 6.5 (Equal to CEFR B2)
+* 🇬🇧  2026 - RT-TEP 6.5 (CEFR B2)
 
 ### Oversea Experiences
 * 🇯🇵  August 2026 - ICT Workshop, Hokkaido, Japan [Read more](https://medium.com/@phanlop.auto/ict-workshop-2026-rmutt-x-hiu-f9438e4713f0)
