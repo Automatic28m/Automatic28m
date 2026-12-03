@@ -14,7 +14,7 @@ Lately, AI brings a lot values to the society rapidly. As a young person who's s
 * 🧠  I'm learning Machine Learning, AI, RAG
 
 ### Oversea Experiences
-* 🇯🇵  August 2026 - ICT Workshop, Hokkaido, Japan 
+* 🇯🇵  August 2026 - ICT Workshop, Hokkaido, Japan [Read more](https://medium.com/@phanlop.auto/ict-workshop-2026-rmutt-x-hiu-f9438e4713f0)
 * 🇯🇵  April 2026 - Internship at NITKC, Kagawa, Japan
 * 🇰🇷  2025 - Global Capstone Design Project at Gyongju, South Korea
 
