@@ -80,6 +80,7 @@ Want to use Claude Code but I am broke 💸
 
 ### Language skill
 * 🇬🇧  2024 - TOEIC 690
+* 🇬🇧  2026 - RT-TEP 6.5 (Equal to CEFR B2)
 
 ### Hobby
 * 🎸  Play bass guitar
