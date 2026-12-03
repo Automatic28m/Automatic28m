@@ -18,6 +18,9 @@ Lately, AI brings a lot values to the society rapidly. As a young person who's s
 * 🇯🇵  April 2026 - Internship at NITKC, Kagawa, Japan
 * 🇰🇷  2025 - Global Capstone Design Project at Gyongju, South Korea
 
+### Certificates
+* 🏆 [Claude 101](https://academy.claude.com/verify/3658674f4f8fd5cb8045fecb5ef6683c)
+
 ### Skills
 ![macOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0)
 
