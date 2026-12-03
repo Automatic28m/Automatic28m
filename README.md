@@ -13,6 +13,10 @@ Lately, AI brings a lot values to the society rapidly. As a young person who's s
 * ✉️  You can contact me at [phanlop.auto@gmail.com](mailto:phanlop.auto@gmail.com)
 * 🧠  I'm learning Machine Learning, AI, RAG
 
+### Language skill
+* 🇬🇧  2024 - TOEIC 690
+* 🇬🇧  2026 - RT-TEP 6.5 (Equal to CEFR B2)
+
 ### Oversea Experiences
 * 🇯🇵  August 2026 - ICT Workshop, Hokkaido, Japan [Read more](https://medium.com/@phanlop.auto/ict-workshop-2026-rmutt-x-hiu-f9438e4713f0)
 * 🇯🇵  April 2026 - Internship at NITKC, Kagawa, Japan
@@ -77,10 +81,6 @@ Want to use Claude Code but I am broke 💸
 * 2025 - B.Eng. Computer Engineering (Currently) - Rajamangala University of Technology Tanyaburi - GPAX 3.98
 * 2023 - High Voc. Cert. Computer Software Dev. - Thai-Austrian Technical College - GPAX 4.00
 * 2021 - Voc. Cert. Infomation Technology - Thai-Austrian Technical College - GPAX 3.92
-
-### Language skill
-* 🇬🇧  2024 - TOEIC 690
-* 🇬🇧  2026 - RT-TEP 6.5 (Equal to CEFR B2)
 
 ### Hobby
 * 🎸  Play bass guitar
