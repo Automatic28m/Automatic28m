@@ -12,6 +12,7 @@ Lately, AI brings a lot values to the society rapidly. As a young person who's s
 * 🖥️  See my portfolio at [phanlopboonluea.netlify.app](https://phanlopboonluea.netlify.app/)
 * ✉️  You can contact me at [phanlop.auto@gmail.com](mailto:phanlop.auto@gmail.com)
 * 🧠  I'm learning Machine Learning, AI, RAG
+* 💡  MBTI - ENTJ-A
 
 ### Language skill
 * 🇬🇧  2024 - TOEIC 690
